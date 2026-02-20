@@ -1,0 +1,24 @@
+//State - Component Memory
+const [count, setCount] = useState(0);
+setCount(count +1);
+
+
+//Props - Parent to child communication
+<ChildComponent name="John" age={25} />
+function ChildComponent({ name, age}) {...}
+
+
+//Add to array 
+setItems([...items, newItem]);
+
+
+//Remove from array
+setItems(items.filter(item => item.id !== id));
+
+
+//Update array
+setItems(items.map(item =>
+item.id === id
+? {...item, property: newValue }
+: item
+));
